@@ -1,0 +1,27 @@
+# ninja log v6
+41	2413	7972879782367588	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/vulkan.c.obj	31d72b5ed72e76f4
+13	2420	7972879782087573	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/context.c.obj	f45e9db59d9a7672
+18	2423	7972879782137658	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/init.c.obj	5266414a841777ee
+24	2563	7972879782197634	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/input.c.obj	3f202300054ba53c
+30	2430	7972879782257559	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/monitor.c.obj	58042434f1288a91
+35	2436	7972879782307572	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/platform.c.obj	59a49000815d7d15
+608	2461	7972879788049573	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/egl_context.c.obj	30011f27dbca5258
+45	2529	7972879782407670	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/window.c.obj	45287bbe17ac8cde
+3	2731	7972879781987639	CMakeFiles/glad.dir/external/glad/src/glad.c.obj	f38e548a5b20faa4
+16	1690	7972882065244177	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/null_monitor.c.obj	69680ddc95c79b6e
+7	1702	7972882065154175	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/osmesa_context.c.obj	f709f09845a9999a
+26	1712	7972882065344184	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/null_joystick.c.obj	254a0da99953948
+41	1722	7972882065491358	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/win32_time.c.obj	368860e8daedf3ca
+52	1749	7972882065601354	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/win32_thread.c.obj	41a6ff4620ec1da6
+31	1756	7972882065384189	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/win32_module.c.obj	842bbb84958d80db
+12	1760	7972882065194174	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/null_init.c.obj	743731bb072c3bfa
+21	1797	7972882065284180	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/null_window.c.obj	8696fdc7499e9a19
+60	1819	7972882065681366	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/win32_init.c.obj	a7781c07fd8c5fc3
+71	1841	7972882065781375	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/win32_joystick.c.obj	c40ea33f39ce550e
+1722	2224	7972882082301217	libglad.a	1f7db5ba03a81e61
+1749	2874	7972882082575203	CMakeFiles/Setup.dir/src/main.cpp.obj	80b77facdd409a61
+1712	3045	7972882082201197	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/wgl_context.c.obj	9075ecd6f8214f81
+1691	3048	7972882081989247	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/win32_monitor.c.obj	1aee264fac970fe5
+1702	3134	7972882082101209	external/glfw/glfw-3.4/src/CMakeFiles/glfw.dir/win32_window.c.obj	1f3e640d1ba8cb07
+3134	3219	7972882096419394	external/glfw/glfw-3.4/src/libglfw3.a	466739f492f499c6
+3219	3409	7972882097274938	Setup.exe	755c7fa76c30bba0
